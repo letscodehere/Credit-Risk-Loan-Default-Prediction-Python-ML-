@@ -1,0 +1,18 @@
+- Raw rows: 150000; duplicates found: 609
+- Target imbalance: 6.68% default rate (highly imbalanced)
+- Missing MonthlyIncome: 29731 rows (19.82%)
+- Missing NumberOfDependents: 3924 rows (2.62%)
+- age == 0 (invalid): 1 row(s)
+- RevolvingUtilization > 1 (should be a ratio): 3321 rows, max observed = 50708
+- DebtRatio > 1: 35137 rows (some legitimate, extreme values are not)
+- Sentinel code 98 in delinquency counts (data-entry anomaly, treated as missing): {'late_30_59': 264, 'late_60_89': 264, 'late_90_plus': 264}
+- Sentinel code 96 in delinquency counts (data-entry anomaly, treated as missing): {'late_30_59': 5, 'late_60_89': 5, 'late_90_plus': 5}
+- Removed 609 exact duplicate rows
+- Dropped 1 row with age = 0 (invalid)
+- 'late_30_59': replaced 225 sentinel (96/98) values with median (0.0)
+- 'late_60_89': replaced 225 sentinel (96/98) values with median (0.0)
+- 'late_90_plus': replaced 225 sentinel (96/98) values with median (0.0)
+- 'revolving_utilization': winsorized 747 rows above the 99.5th percentile (1.37) — raw max was 50708
+- 'debt_ratio': winsorized 1494 rows above the 99th percentile (4985.11)
+- 'monthly_income': added missing-value flag; imputed 29731 nulls with the median ($5,400)
+- 'dependents': imputed 3924 nulls with the mode (0.0)
