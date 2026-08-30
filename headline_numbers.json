@@ -1,0 +1,10 @@
+{
+  "baseline_auc": 0.7089,
+  "best_model": "Random Forest (engineered + balanced)",
+  "best_auc": 0.8659,
+  "best_auc_improvement_pct": 22.1,
+  "rf_auc": 0.8659,
+  "rf_auc_improvement_pct": 22.1,
+  "logreg_auc": 0.8612,
+  "logreg_auc_improvement_pct": 21.5
+}

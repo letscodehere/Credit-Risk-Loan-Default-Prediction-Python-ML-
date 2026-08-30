@@ -1,0 +1,6 @@
+,AUC,Accuracy,Precision,Recall,F1,AUC Improvement vs Baseline
+Baseline Logistic Regression,0.7089,0.9342,0.6,0.0479,0.0887,-0.0
+"Logistic Regression (engineered, no class-weight)",0.86,0.9365,0.5934,0.1651,0.2583,21.3
+Logistic Regression (engineered + balanced),0.8612,0.8035,0.2211,0.7662,0.3431,21.5
+Random Forest (engineered + balanced),0.8659,0.8257,0.2416,0.749,0.3654,22.1
+Random Forest + SMOTE (engineered),0.8509,0.83,0.238,0.6986,0.355,20.0

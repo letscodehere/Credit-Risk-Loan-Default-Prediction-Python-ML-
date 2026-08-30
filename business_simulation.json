@@ -1,0 +1,25 @@
+{
+  "assumptions": {
+    "avg_loan_ticket_size_usd": 10000,
+    "loss_given_default_pct": 60.0
+  },
+  "test_set_size": 37348,
+  "actual_defaults_in_test_set": 2502,
+  "scenario_A_approve_all": {
+    "bad_loans_approved": 2502,
+    "expected_loss_usd": 15012000.0
+  },
+  "scenario_B_baseline_model": {
+    "bad_loans_approved": 2382,
+    "expected_loss_usd": 14292000.0,
+    "recall": 0.048
+  },
+  "scenario_C_final_rf_model": {
+    "bad_loans_approved_missed": 628,
+    "good_borrowers_declined": 5882,
+    "expected_loss_usd": 3768000.0
+  },
+  "expected_loss_avoided_vs_no_model_usd": 11244000.0,
+  "expected_loss_avoided_vs_baseline_model_usd": 10524000.0,
+  "pct_reduction_in_expected_loss_vs_baseline": 73.6
+}
